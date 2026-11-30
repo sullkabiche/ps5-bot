@@ -10,27 +10,27 @@
     "last_price": null
   },
   "https://www.boulanger.com/ref/1198075": {
-    "fails": 172
+    "fails": 173
   },
   "https://www.boulanger.com/ref/1228868": {
-    "fails": 172
+    "fails": 173
   },
   "https://www.boulanger.com/ref/1231915": {
-    "fails": 172
+    "fails": 173
   },
   "https://www.fnac.com/Console-Sony-PS5-Edition-Digital/a14840008/w-4": {
-    "fails": 172
+    "fails": 173
   },
   "https://www.laposte.fr/boutique/sony-ps5-console-playstation-5-slim-digital-chassis-d-825-go/p/mp-600204570": {
-    "fails": 172
+    "fails": 173
   },
   "https://www.ldlc.com/fiche/PB00583327.html": {
     "alerted": false,
-    "fails": 0,
+    "fails": 1,
     "last_price": 599.95
   },
   "https://www.pccomponentes.fr/chassis-numerique-sony-playstation-5-slim-e": {
-    "fails": 172
+    "fails": 173
   },
   "https://www.pixmania.com/fr/fr/pack-ps5-slim-et-fortnite-cobalt-star-console-de-jeux-playstation-5-slim-digitale-1-to-blanc-342257.html": {
     "alerted": false,
@@ -43,25 +43,25 @@
     "last_price": 599.0
   },
   "liste::https://www.cdiscount.com/jeux-pc-video-console/r-console+de+jeux+playstation+5.html": {
-    "fails": 171
+    "fails": 172
   },
   "liste::https://www.klarna.com/fr/shopping/sp/playstation-5-digital/": {
-    "fails": 9,
+    "fails": 0,
     "items": {
       "www.klarna.com/fr/shopping/pl/cl52/3211644574/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB/": {
         "price": 433.33,
         "title": "Sony PlayStation 5 Slim Digital Edition 1TB (2023) 1 To Stockage Interne 1 299,99 € Ou 3 paiements d",
         "url": "https://www.klarna.com/fr/shopping/pl/cl52/3211644574/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB/"
       },
-      "www.klarna.com/fr/shopping/pl/cl52/3378071070/Consoles-de-jeu/Sony-PlayStation-5-Slim-Digital-Edition-1-TB-Fortnite-Cobalt-Star-Edition-White/": {
-        "price": 516.66,
-        "title": "Sony PlayStation 5 Slim Digital Edition 1 TB Fortnite Cobalt Star Edition - White 1 To Stockage Inte",
-        "url": "https://www.klarna.com/fr/shopping/pl/cl52/3378071070/Consoles-de-jeu/Sony-PlayStation-5-Slim-Digital-Edition-1-TB-Fortnite-Cobalt-Star-Edition-White/"
-      },
       "www.klarna.com/fr/shopping/pl/cl52/3400224410/Consoles-de-jeu/Sony-PlayStation-5-Slim-Edition-numerique-Astro-Bot-Bundle-1-To-Blanc/": {
         "price": 516.66,
         "title": "Sony PlayStation 5 Slim (PS5) Digital Edition 1TB - Astro Bot Bundle 1 To Stockage Interne 1 549,99 ",
         "url": "https://www.klarna.com/fr/shopping/pl/cl52/3400224410/Consoles-de-jeu/Sony-PlayStation-5-Slim-Edition-numerique-Astro-Bot-Bundle-1-To-Blanc/"
+      },
+      "www.klarna.com/fr/shopping/pl/cl52/3404041684/Consoles-de-jeu/Sony-PlayStation-5-Digital-Edition-White-Black/": {
+        "price": 225.63,
+        "title": "Sony PlayStation 5 Digital Edition - White/Black 1 To Stockage Interne 1 275 € Ou 225,63 €/mois Ou 6",
+        "url": "https://www.klarna.com/fr/shopping/pl/cl52/3404041684/Consoles-de-jeu/Sony-PlayStation-5-Digital-Edition-White-Black/"
       },
       "www.klarna.com/fr/shopping/pl/cl52/3433522879/Consoles-de-jeu/Sony-PlayStation-5-Slim-Digital-Edition-825-GB-White/": {
         "price": 289.66,
@@ -74,7 +74,7 @@
         "url": "https://www.klarna.com/fr/shopping/pl/cl52/3435516576/Consoles-de-jeu/Sony-PlayStation-5-Slim-Digital-Edition-825-GB-EA-Sports-FC-26-Bundle/"
       },
       "www.klarna.com/fr/shopping/pl/cl52/3441797775/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB-Fortnite-Flowering-Chaos/": {
-        "price": 499.99,
+        "price": 566.66,
         "title": "Sony PlayStation 5 Slim Digital Edition 1 TB - Fortnite Flowering Chaos 1 To Stockage Interne, Inclu",
         "url": "https://www.klarna.com/fr/shopping/pl/cl52/3441797775/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB-Fortnite-Flowering-Chaos/"
       },
@@ -101,7 +101,7 @@
     }
   },
   "liste::https://www.klarna.com/fr/shopping/sp/ps5-digital-edition/": {
-    "fails": 9,
+    "fails": 0,
     "items": {
       "www.klarna.com/fr/shopping/pl/cl52/3211644574/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB/": {
         "price": 433.33,
@@ -118,18 +118,18 @@
         "title": "Sony PlayStation 5 Slim (PS5) Digital Edition 1TB - Astro Bot Bundle 1 To Stockage Interne 1 549,99 ",
         "url": "https://www.klarna.com/fr/shopping/pl/cl52/3400224410/Consoles-de-jeu/Sony-PlayStation-5-Slim-Edition-numerique-Astro-Bot-Bundle-1-To-Blanc/"
       },
+      "www.klarna.com/fr/shopping/pl/cl52/3404041684/Consoles-de-jeu/Sony-PlayStation-5-Digital-Edition-White-Black/": {
+        "price": 225.63,
+        "title": "Sony PlayStation 5 Digital Edition - White/Black 1 To Stockage Interne 1 275 € Ou 225,63 €/mois Ou 6",
+        "url": "https://www.klarna.com/fr/shopping/pl/cl52/3404041684/Consoles-de-jeu/Sony-PlayStation-5-Digital-Edition-White-Black/"
+      },
       "www.klarna.com/fr/shopping/pl/cl52/3433522879/Consoles-de-jeu/Sony-PlayStation-5-Slim-Digital-Edition-825-GB-White/": {
         "price": 289.66,
         "title": "Sony PlayStation 5 Slim Digital Edition 825 GB 825 Go Stockage Interne 1 069 € Ou 3 paiements de 289",
         "url": "https://www.klarna.com/fr/shopping/pl/cl52/3433522879/Consoles-de-jeu/Sony-PlayStation-5-Slim-Digital-Edition-825-GB-White/"
       },
-      "www.klarna.com/fr/shopping/pl/cl52/3435516576/Consoles-de-jeu/Sony-PlayStation-5-Slim-Digital-Edition-825-GB-EA-Sports-FC-26-Bundle/": {
-        "price": 516.66,
-        "title": "Sony PlayStation 5 Slim Digital Edition 825 GB EA Sports FC 26 Bundle 825 Go Stockage Interne 1 549,",
-        "url": "https://www.klarna.com/fr/shopping/pl/cl52/3435516576/Consoles-de-jeu/Sony-PlayStation-5-Slim-Digital-Edition-825-GB-EA-Sports-FC-26-Bundle/"
-      },
       "www.klarna.com/fr/shopping/pl/cl52/3441797775/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB-Fortnite-Flowering-Chaos/": {
-        "price": 499.99,
+        "price": 566.66,
         "title": "Sony PlayStation 5 Slim Digital Edition 1 TB - Fortnite Flowering Chaos 1 To Stockage Interne, Inclu",
         "url": "https://www.klarna.com/fr/shopping/pl/cl52/3441797775/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB-Fortnite-Flowering-Chaos/"
       },
