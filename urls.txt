@@ -1,36 +1,51 @@
 # ===========================================================
-#  LISTE DES PAGES À SURVEILLER (PS5 Digital)
+#  LISTE DES PAGES À SURVEILLER (PS5 Digital, livraison en France)
 #  Une ligne = une page.  Format :   Enseigne | adresse de la page
-#  Pour une page de RECHERCHE ou de COMPARATEUR (plusieurs offres),
-#  ajoute  | liste  à la fin : le bot signale alors les nouvelles offres.
+#  Ajoute  | liste  à la fin pour une page de RECHERCHE / COMPARATEUR :
+#  le bot signale alors les nouvelles offres et les baisses de prix.
 #  Les lignes qui commencent par # sont ignorées.
+#  Pour voir quels sites marchent : onglet Actions > dernier passage >
+#  check > Lancer le bot > ligne "Bilan".
 # ===========================================================
 
-# ---------- Pages trouvées et prêtes à l'emploi ----------
+# ---------- 1) Pages produit trouvées (adresses vues pendant mes recherches) ----------
+PlayStation officiel (console) | https://www.playstation.com/fr-fr/ps5/digital-edition-825-gb/
+PlayStation officiel (pack EA FC 26) | https://www.playstation.com/fr-fr/ps5/digital-edition-825-gb/product/ea-sports-fc-26-bundle/
+PlayStation officiel (pack Wolverine) | https://www.playstation.com/fr-fr/ps5/digital-edition-825-gb/product/marvels-wolverine-battle-yellow-limited-edition-bundle/
+PlayStation officiel (pack 2 manettes) | https://www.playstation.com/fr-fr/ps5/digital-edition-825-gb/product/digital-edition-825-gb-two-dualsense-bundle/
 Fnac | https://www.fnac.com/Console-Sony-PS5-Edition-Digital/a14840008/w-4
 Boulanger | https://www.boulanger.com/ref/1228868
 Boulanger (pack Fortnite) | https://www.boulanger.com/ref/1231915
 Boulanger (ancien modèle digital) | https://www.boulanger.com/ref/1198075
-PlayStation Direct | https://direct.playstation.com/fr-fr/buy-consoles/playstation5-digital-edition-console-825-gb
-PlayStation Direct (pack Wolverine) | https://direct.playstation.com/fr-fr/buy-consoles/playstation5-digital-edition-console-825-gb-marvels-wolverine-battle-yellow-limited-edition-bundle
+LDLC | https://www.ldlc.com/fiche/PB00583327.html
 PcComponentes | https://www.pccomponentes.fr/chassis-numerique-sony-playstation-5-slim-e
 Son-Video | https://www.son-video.com/article/364-consoles-de-jeux/sony/ps5-slim-edition-digitale-chassis-e
 La Poste (marketplace) | https://www.laposte.fr/boutique/sony-ps5-console-playstation-5-slim-digital-chassis-d-825-go/p/mp-600204570
 Pixmania (marketplace) | https://www.pixmania.com/fr/fr/pack-ps5-slim-et-fortnite-cobalt-star-console-de-jeux-playstation-5-slim-digitale-1-to-blanc-342257.html
-LDLC | https://www.ldlc.com/fiche/PB00583327.html
+Amazon.de (livre en France) | https://www.amazon.de/dp/B0FN7ZG39D
 
-# ---------- Pages "liste" : détection des NOUVELLES offres ----------
+# ---------- 2) Comparateurs et bons plans (nouvelles offres de TOUS les marchands) ----------
 Klarna (comparateur) | https://www.klarna.com/fr/shopping/sp/ps5-digital-edition/ | liste
 Klarna (comparateur 2) | https://www.klarna.com/fr/shopping/sp/playstation-5-digital/ | liste
-Cdiscount (recherche) | https://www.cdiscount.com/jeux-pc-video-console/r-console+de+jeux+playstation+5.html | liste
+Dealabs (bons plans) | https://www.dealabs.com/search?q=ps5%20digital | liste
 
-# ---------- À compléter toi-même (copie l'adresse depuis ton navigateur) ----------
-# Ces enseignes vendent la PS5 Digital mais je n'ai pas pu récupérer l'adresse exacte.
-# Amazon | https://www.amazon.fr/dp/XXXXXXXXXX
-# Cdiscount | https://www.cdiscount.com/...
-# Darty | https://www.darty.com/...
-# Joybuy | https://www.joybuy.fr/...
-# Micromania | https://www.micromania.fr/...
-# E.Leclerc | https://www.e.leclerc/fp/...
-# Carrefour | https://www.carrefour.fr/p/...
-# Auchan | https://www.auchan.fr/...
+# ---------- 3) Pages de recherche des enseignes (NON TESTÉES) ----------
+# Ce sont les adresses de recherche habituelles de ces sites, je n'ai pas pu les tester.
+# Si le journal indique "aucune offre repérée" ou une erreur, le site ne marche pas avec
+# le bot : mets un # devant la ligne pour la désactiver.
+Cdiscount | https://www.cdiscount.com/jeux-pc-video-console/r-console+de+jeux+playstation+5.html | liste
+Cdiscount (digital) | https://www.cdiscount.com/search/10/ps5+digital.html | liste
+Amazon.fr | https://www.amazon.fr/s?k=ps5+digital | liste
+Fnac (recherche) | https://www.fnac.com/SearchResult/ResultList.aspx?Search=ps5+digital | liste
+Boulanger (recherche) | https://www.boulanger.com/resultats?tr=ps5%20digital | liste
+Darty | https://www.darty.com/nav/recherche?text=ps5+digital | liste
+Micromania | https://www.micromania.fr/search?q=ps5+digital | liste
+E.Leclerc | https://www.e.leclerc/recherche?q=ps5%20digital | liste
+Carrefour | https://www.carrefour.fr/s?q=ps5+digital | liste
+Auchan | https://www.auchan.fr/recherche?text=ps5+digital | liste
+Cultura | https://www.cultura.com/search/results?search_query=ps5+digital | liste
+Electro Depot | https://www.electrodepot.fr/catalogsearch/result/?q=ps5+digital | liste
+LDLC (recherche) | https://www.ldlc.com/recherche/ps5%20digital/ | liste
+Materiel.net | https://www.materiel.net/recherche/ps5%20digital/ | liste
+Rakuten (marketplace) | https://fr.shopping.rakuten.com/search/ps5+digital | liste
+eBay.fr (neuf, achat immédiat) | https://www.ebay.fr/sch/i.html?_nkw=ps5+digital&LH_BIN=1&LH_ItemCondition=1000 | liste
