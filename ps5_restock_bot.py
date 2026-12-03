@@ -58,10 +58,11 @@ UNAVAILABLE_WORDS = [
     "indisponible", "épuisé", "rupture de stock", "victime de son succès",
     "plus disponible", "actuellement indisponible", "bientôt disponible",
     "produit non disponible", "alerte disponibilité", "me prévenir",
+    "non disponible à l'achat", "derzeit nicht verfügbar",
 ]
 AVAILABLE_WORDS = [
     "ajouter au panier", "ajouter à mon panier", "acheter maintenant",
-    "en stock", "disponible immédiatement", "add to cart",
+    "en stock", "disponible immédiatement", "add to cart", "in den einkaufswagen",
 ]
 
 # Filtres pour les pages "liste"
@@ -130,8 +131,32 @@ def _to_price(value):
     return float(m.group()) if m else None
 
 
-def analyse_page(html):
+PS_UNAVAILABLE = ("non disponible à l'achat", "non disponible à l’achat", "rupture de stock")
+PS_AVAILABLE = ("ajouter au panier", "passer à l'achat", "passer à l’achat", "acheter maintenant")
+
+
+def analyse_playstation(soup):
+    """Pages officielles playstation.com / direct.playstation.com."""
+    text = " ".join(soup.get_text(" ", strip=True).split())
+    low = text.lower()
+    price = None
+    h1 = soup.find("h1")
+    if h1:
+        title = " ".join(h1.get_text(" ", strip=True).split())
+        m = re.search(re.escape(title) + r"\s*€\s*(\d+(?:[.,]\d{2})?)", text)
+        if m:
+            price = _to_price(m.group(1))
+    if any(w in low for w in PS_UNAVAILABLE):
+        return False, price, "playstation"
+    if any(w in low for w in PS_AVAILABLE):
+        return True, price, "playstation"
+    return None, price, "indéterminé"
+
+
+def analyse_page(html, url=""):
     soup = BeautifulSoup(html, "html.parser")
+    if urlparse(url).netloc.endswith("playstation.com"):
+        return analyse_playstation(soup)
     available, price = None, None
     for tag in soup.find_all("script", type="application/ld+json"):
         try:
@@ -382,15 +407,16 @@ def save_state(state):
     STATE_FILE.write_text(json.dumps(state, indent=2, ensure_ascii=False, sort_keys=True))
 
 
+FAILING = []  # sites en échec durable, regroupés dans une seule notification
+
+
 def handle_failure(state, key, prev, store, error):
     fails = prev.get("fails", 0) + 1
     state[key] = {**prev, "fails": fails}
     log(f"{store}: {error}")
     if fails == 10:
-        notify(
-            f"Bot PS5 : {store} en erreur",
-            f"10 échecs consécutifs ({error}). Page changée ou site qui bloque le bot.",
-        )
+        FAILING.append(f"{store} ({error})")
+    return "bloqué" if "bloqué" in error else "erreur"
 
 
 def handle_product(session, state, product):
@@ -398,9 +424,8 @@ def handle_product(session, state, product):
     prev = state.get(key, {})
     html, error = fetch(session, key)
     if error:
-        handle_failure(state, key, prev, store, error)
-        return
-    available, price, method = analyse_page(html)
+        return handle_failure(state, key, prev, store, error)
+    available, price, method = analyse_page(html, key)
     in_range = price is None or in_budget(price)
     price_txt = f"{price:.2f} €" if price else "prix inconnu"
     status = "DISPO" if available else "indispo" if available is False else "?"
@@ -421,6 +446,7 @@ def handle_product(session, state, product):
         alerted = False  # re-arme l'alerte pour le prochain restock
 
     state[key] = {"alerted": alerted, "fails": 0, "last_price": price or old_price}
+    return "lisible" if available is not None else "illisible"
 
 
 def handle_list(session, state, product):
@@ -428,25 +454,35 @@ def handle_list(session, state, product):
     prev = state.get(key, {})
     html, error = fetch(session, product["url"])
     if error:
-        handle_failure(state, key, prev, store, error)
-        return
-    process_list(state, key, store, extract_items(html, product["url"]))
+        return handle_failure(state, key, prev, store, error)
+    ok = process_list(state, key, store, extract_items(html, product["url"]))
+    return "lisible" if ok else "illisible"
 
 
 def run_once(session, state, products):
+    stats = {}
     for product in products:
         try:
             if product["kind"] == "liste":
-                handle_list(session, state, product)
+                status = handle_list(session, state, product)
             else:
-                handle_product(session, state, product)
+                status = handle_product(session, state, product)
         except Exception as e:  # un site cassé ne doit pas bloquer les autres
             log(f"{product['store']}: erreur inattendue ({e})")
+            status = "erreur"
+        stats[status] = stats.get(status, 0) + 1
         time.sleep(random.uniform(2, 6))
     try:
         run_google_shopping(state)
     except Exception as e:
         log(f"Google Shopping: erreur inattendue ({e})")
+    log("Bilan : " + ", ".join(f"{n} {s}" for s, n in sorted(stats.items())))
+    if FAILING:
+        notify(
+            f"Bot PS5 : {len(FAILING)} site(s) en échec durable",
+            "\n".join(FAILING) + "\nPage changée ou site qui bloque le bot.",
+        )
+        FAILING.clear()
     save_state(state)
 
 
