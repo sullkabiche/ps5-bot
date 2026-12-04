@@ -15,19 +15,19 @@
     "last_price": null
   },
   "https://www.boulanger.com/ref/1198075": {
-    "fails": 213
+    "fails": 214
   },
   "https://www.boulanger.com/ref/1228868": {
-    "fails": 213
+    "fails": 214
   },
   "https://www.boulanger.com/ref/1231915": {
-    "fails": 213
+    "fails": 214
   },
   "https://www.fnac.com/Console-Sony-PS5-Edition-Digital/a14840008/w-4": {
-    "fails": 213
+    "fails": 214
   },
   "https://www.laposte.fr/boutique/sony-ps5-console-playstation-5-slim-digital-chassis-d-825-go/p/mp-600204570": {
-    "fails": 213
+    "fails": 214
   },
   "https://www.ldlc.com/fiche/PB00583327.html": {
     "alerted": false,
@@ -35,7 +35,7 @@
     "last_price": 599.95
   },
   "https://www.pccomponentes.fr/chassis-numerique-sony-playstation-5-slim-e": {
-    "fails": 213
+    "fails": 214
   },
   "https://www.pixmania.com/fr/fr/pack-ps5-slim-et-fortnite-cobalt-star-console-de-jeux-playstation-5-slim-digitale-1-to-blanc-342257.html": {
     "alerted": false,
@@ -44,22 +44,22 @@
   },
   "https://www.playstation.com/fr-fr/ps5/digital-edition-825-gb/": {
     "alerted": false,
-    "fails": 1,
+    "fails": 0,
     "last_price": 599.99
   },
   "https://www.playstation.com/fr-fr/ps5/digital-edition-825-gb/product/digital-edition-825-gb-two-dualsense-bundle/": {
     "alerted": false,
-    "fails": 1,
+    "fails": 0,
     "last_price": 649.99
   },
   "https://www.playstation.com/fr-fr/ps5/digital-edition-825-gb/product/ea-sports-fc-26-bundle/": {
     "alerted": false,
-    "fails": 1,
+    "fails": 0,
     "last_price": 499.99
   },
   "https://www.playstation.com/fr-fr/ps5/digital-edition-825-gb/product/marvels-wolverine-battle-yellow-limited-edition-bundle/": {
     "alerted": false,
-    "fails": 1,
+    "fails": 0,
     "last_price": 649.99
   },
   "https://www.son-video.com/article/364-consoles-de-jeux/sony/ps5-slim-edition-digitale-chassis-e": {
@@ -68,56 +68,121 @@
     "last_price": 599.0
   },
   "liste::https://fr.shopping.rakuten.com/search/ps5+digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.amazon.fr/s?k=ps5+digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.auchan.fr/recherche?text=ps5+digital": {
     "fails": 0,
     "items": {
+      "www.auchan.fr/double-dragon-revive-limited-edition-ps5/pr-C1848705": {
+        "price": 541.4,
+        "title": "Double Dragon: Revive - Limited Edition PS5 41,40€ / pce 45,36€ / pce 46,10€ / pce 46,60€ / pce 57,5",
+        "url": "https://www.auchan.fr/double-dragon-revive-limited-edition-ps5/pr-C1848705"
+      },
+      "www.auchan.fr/final-fantasy-resonance-ps5/pr-C1884898": {
+        "price": 551.02,
+        "title": "(8) Final Fantasy Resonance PS5 51,02€ / pce 70,16€ / pce 73,32€ / pce 73,73€ / pce 81,20€ / pce 93,",
+        "url": "https://www.auchan.fr/final-fantasy-resonance-ps5/pr-C1884898"
+      },
+      "www.auchan.fr/grime-2-definitive-edition-ps5/pr-C1892983": {
+        "price": 537.98,
+        "title": "Grime 2 Definitive Edition PS5 37,98€ / pce 46,70€ / pce 52,20€ / pce 59,98€ / pce Vendu par Multish",
+        "url": "https://www.auchan.fr/grime-2-definitive-edition-ps5/pr-C1892983"
+      },
+      "www.auchan.fr/manette-sans-fil-access-ps5/pr-C1764375": {
+        "price": 597.7,
+        "title": "(4) Manette Sans Fil Access PS5 97,70€ / pce 102,38€ / pce 105,54€ / pce 119,30€ / pce Vendu par 2KI",
+        "url": "https://www.auchan.fr/manette-sans-fil-access-ps5/pr-C1764375"
+      },
+      "www.auchan.fr/slime-rancher-2-ps5/pr-C1859101": {
+        "price": 524.59,
+        "title": "Slime Rancher 2 PS5 24,59€ / pce 56,80€ / pce Vendu par Multishop Vendu par Digital Bay",
+        "url": "https://www.auchan.fr/slime-rancher-2-ps5/pr-C1859101"
+      },
       "www.auchan.fr/sony-console-playstation-5-digital-chassis-e/pr-C1850477": {
-        "price": 1808.58,
-        "title": "SONY Console Playstation 5 Digital Châssis E 1 808,58€ / pce Vendu par Multishop",
+        "price": 1796.44,
+        "title": "SONY Console Playstation 5 Digital Châssis E 1 796,44€ / pce Vendu par Multishop",
         "url": "https://www.auchan.fr/sony-console-playstation-5-digital-chassis-e/pr-C1850477"
+      },
+      "www.auchan.fr/sony-manette-dualsense-chrome-indigo-ps5/pr-C1857461": {
+        "price": 574.99,
+        "title": "SONY Manette DualSense Chrome Indigo PS5 74,99€ / pce 97,45€ / pce 104,90€ / pce Vendu par MASS DIST",
+        "url": "https://www.auchan.fr/sony-manette-dualsense-chrome-indigo-ps5/pr-C1857461"
+      },
+      "www.auchan.fr/sony-manette-dualsense-edition-speciale-icon-blue-ps5/pr-C1892367": {
+        "price": 579.99,
+        "title": "SONY Manette DualSense édition spéciale Icon Blue PS5 79,99€ / pce 86,50€ / pce 89,55€ / pce 102,83€",
+        "url": "https://www.auchan.fr/sony-manette-dualsense-edition-speciale-icon-blue-ps5/pr-C1892367"
+      },
+      "www.auchan.fr/sony-manette-dualsense-nova-pink-ps5/pr-C1854977": {
+        "price": 585.05,
+        "title": "SONY Manette DualSense Nova Pink PS5 85,05€ / pce 85,41€ / pce 89,73€ / pce 101,30€ / pce Vendu par ",
+        "url": "https://www.auchan.fr/sony-manette-dualsense-nova-pink-ps5/pr-C1854977"
+      },
+      "www.auchan.fr/sony-manette-sans-fil-dualsense-chrome-pearl-ps5/pr-C1856153": {
+        "price": 571.0,
+        "title": "SONY Manette Sans Fil DualSense - Chrome Pearl PS5 71,00€ / pce 93,61€ / pce 105,10€ / pce 166,84€ /",
+        "url": "https://www.auchan.fr/sony-manette-sans-fil-dualsense-chrome-pearl-ps5/pr-C1856153"
+      },
+      "www.auchan.fr/sony-manette-sans-fil-dualsense-starlight-blue-ps5/pr-C1856154": {
+        "price": 572.74,
+        "title": "SONY Manette Sans fil DualSense - Starlight Blue PS5 72,74€ / pce 74,99€ / pce 78,92€ / pce 88,45€ /",
+        "url": "https://www.auchan.fr/sony-manette-sans-fil-dualsense-starlight-blue-ps5/pr-C1856154"
+      },
+      "www.auchan.fr/sony-telecommande-multimedia-blanche-pour-ps5/pr-C1316021": {
+        "price": 532.87,
+        "title": "(1) SONY Télécommande multimédia blanche pour PS5 32,87€ / pce 36,95€ / pce 37,08€ / pce 41,90€ / pc",
+        "url": "https://www.auchan.fr/sony-telecommande-multimedia-blanche-pour-ps5/pr-C1316021"
+      },
+      "www.auchan.fr/syberia-the-world-before-20-years-edition-ps5/pr-C1569887": {
+        "price": 542.1,
+        "title": "Syberia: The World Before - 20 Years Edition PS5 42,10€ / pce 49,77€ / pce 59,40€ / pce Vendu par AS",
+        "url": "https://www.auchan.fr/syberia-the-world-before-20-years-edition-ps5/pr-C1569887"
+      },
+      "www.auchan.fr/thrustmaster-joystick-simtask-farmstick-ps5/pr-C1895423": {
+        "price": 5124.33,
+        "title": "THRUSTMASTER Joystick Simtask Farmstick PS5 124,33€ / pce 127,22€ / pce 132,64€ / pce 137,81€ / pce ",
+        "url": "https://www.auchan.fr/thrustmaster-joystick-simtask-farmstick-ps5/pr-C1895423"
       }
     }
   },
   "liste::https://www.boulanger.com/resultats?tr=ps5%20digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.carrefour.fr/s?q=ps5+digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.cdiscount.com/jeux-pc-video-console/r-console+de+jeux+playstation+5.html": {
-    "fails": 212
+    "fails": 213
   },
   "liste::https://www.cdiscount.com/search/10/ps5+digital.html": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.cultura.com/search/results?search_query=ps5+digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.darty.com/nav/recherche?text=ps5+digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.dealabs.com/search?q=ps5%20digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.e.leclerc/recherche?q=ps5%20digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.ebay.fr/sch/i.html?_nkw=ps5+digital&LH_BIN=1&LH_ItemCondition=1000": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.electrodepot.fr/catalogsearch/result/?q=ps5+digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.fnac.com/SearchResult/ResultList.aspx?Search=ps5+digital": {
-    "fails": 5
+    "fails": 6
   },
   "liste::https://www.klarna.com/fr/shopping/sp/playstation-5-digital/": {
-    "fails": 9,
+    "fails": 10,
     "items": {
       "www.klarna.com/fr/shopping/pl/cl52/3211644574/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB/": {
         "price": 433.33,
@@ -172,7 +237,7 @@
     }
   },
   "liste::https://www.klarna.com/fr/shopping/sp/ps5-digital-edition/": {
-    "fails": 9,
+    "fails": 10,
     "items": {
       "www.klarna.com/fr/shopping/pl/cl52/3211644574/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB/": {
         "price": 433.33,
@@ -247,6 +312,6 @@
     }
   },
   "liste::https://www.micromania.fr/search?q=ps5+digital": {
-    "fails": 5
+    "fails": 6
   }
 }
