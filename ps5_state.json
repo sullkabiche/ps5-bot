@@ -15,19 +15,19 @@
     "last_price": null
   },
   "https://www.boulanger.com/ref/1198075": {
-    "fails": 210
+    "fails": 211
   },
   "https://www.boulanger.com/ref/1228868": {
-    "fails": 210
+    "fails": 211
   },
   "https://www.boulanger.com/ref/1231915": {
-    "fails": 210
+    "fails": 211
   },
   "https://www.fnac.com/Console-Sony-PS5-Edition-Digital/a14840008/w-4": {
-    "fails": 210
+    "fails": 211
   },
   "https://www.laposte.fr/boutique/sony-ps5-console-playstation-5-slim-digital-chassis-d-825-go/p/mp-600204570": {
-    "fails": 210
+    "fails": 211
   },
   "https://www.ldlc.com/fiche/PB00583327.html": {
     "alerted": false,
@@ -35,7 +35,7 @@
     "last_price": 599.95
   },
   "https://www.pccomponentes.fr/chassis-numerique-sony-playstation-5-slim-e": {
-    "fails": 210
+    "fails": 211
   },
   "https://www.pixmania.com/fr/fr/pack-ps5-slim-et-fortnite-cobalt-star-console-de-jeux-playstation-5-slim-digitale-1-to-blanc-342257.html": {
     "alerted": false,
@@ -68,10 +68,10 @@
     "last_price": 599.0
   },
   "liste::https://fr.shopping.rakuten.com/search/ps5+digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.amazon.fr/s?k=ps5+digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.auchan.fr/recherche?text=ps5+digital": {
     "fails": 0,
@@ -154,40 +154,40 @@
     }
   },
   "liste::https://www.boulanger.com/resultats?tr=ps5%20digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.carrefour.fr/s?q=ps5+digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.cdiscount.com/jeux-pc-video-console/r-console+de+jeux+playstation+5.html": {
-    "fails": 209
+    "fails": 210
   },
   "liste::https://www.cdiscount.com/search/10/ps5+digital.html": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.cultura.com/search/results?search_query=ps5+digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.darty.com/nav/recherche?text=ps5+digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.dealabs.com/search?q=ps5%20digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.e.leclerc/recherche?q=ps5%20digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.ebay.fr/sch/i.html?_nkw=ps5+digital&LH_BIN=1&LH_ItemCondition=1000": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.electrodepot.fr/catalogsearch/result/?q=ps5+digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.fnac.com/SearchResult/ResultList.aspx?Search=ps5+digital": {
-    "fails": 2
+    "fails": 3
   },
   "liste::https://www.klarna.com/fr/shopping/sp/playstation-5-digital/": {
-    "fails": 6,
+    "fails": 7,
     "items": {
       "www.klarna.com/fr/shopping/pl/cl52/3211644574/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB/": {
         "price": 433.33,
@@ -242,7 +242,7 @@
     }
   },
   "liste::https://www.klarna.com/fr/shopping/sp/ps5-digital-edition/": {
-    "fails": 6,
+    "fails": 7,
     "items": {
       "www.klarna.com/fr/shopping/pl/cl52/3211644574/Consoles-de-jeu/Sony-PlayStation-5-%28PS5%29-Slim-Digital-Edition-1TB/": {
         "price": 433.33,
@@ -317,6 +317,6 @@
     }
   },
   "liste::https://www.micromania.fr/search?q=ps5+digital": {
-    "fails": 2
+    "fails": 3
   }
 }
